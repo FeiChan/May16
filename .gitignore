@@ -1,0 +1,18 @@
+# GCC 编译中间/输出文件
+*.o
+*.so
+*.a
+*.out
+a.out
+*.gch       # 预编译头文件
+
+# 调试符号
+*.dSYM/     # 如果有用调试工具
+*.gcda      # gcov 覆盖率
+*.gcno
+*.gcov
+
+# 临时备份
+*~
+*.bak
+*.swp
